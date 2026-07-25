@@ -1,0 +1,9 @@
+[project]
+name = "cs50p"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.5",
+    "pytest>=9.1.1",
+]
